@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussion Forum
+    url: https://github.com/yourusername/breast-tumor-diagnosis/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📚 Documentation
+    url: https://github.com/yourusername/breast-tumor-diagnosis#readme
+    about: Check the documentation for usage instructions
+  - name: 🔒 Security Issue
+    url: https://github.com/yourusername/breast-tumor-diagnosis/security
+    about: Report a security vulnerability (see SECURITY.md)
+
